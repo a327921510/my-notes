@@ -71,8 +71,8 @@ nav { background: var(--nav); color: white; position: relative; z-index: 2; }
 
 /* Lake banner */
 .hero {
-  height: clamp(29rem, 28.5vw, 39rem);
-  padding-bottom: min(2.65vw, 3rem);
+  height: clamp(30rem, 28.5vw, 39rem);
+  padding-bottom: min(2.25vw, 3rem);
   display: grid;
   align-content: center;
   justify-items: center;
