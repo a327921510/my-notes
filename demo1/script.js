@@ -128,7 +128,9 @@ document.addEventListener("keydown", (event) => {
     closeMenus();
   }
 });
-mobile.addEventListener("change", closeMenus);
+mobile.addEventListener("change", () => {
+  if (mobile.matches || nav.classList.contains("open")) closeMenus();
+});
 // The desktop design shows the three-column menu on first view.
 if (!mobile.matches) showMenus(groups[0]);
 
@@ -152,7 +154,7 @@ function showDetail(title, ...paragraphs) {
     paragraph.textContent = text;
     detailBody.append(paragraph);
   }
-  dialog.showModal();
+  if (!dialog.open) dialog.showModal();
   dialog.scrollTop = 0;
 }
 
