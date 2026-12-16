@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>中国牙都网 · 江西都昌 三百年牙都</title>
+    <link rel="icon" href="images/tooth.webp">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body id="home">
+    <header>
+      <div class="masthead">
+        <div class="wrap masthead-inner">
+          <a class="brand" href="#home" aria-label="中国牙都网首页">
+            <img src="images/tooth.webp" alt="">
+            <span>中国牙都网<small>CHINA DENTAL CAPITAL</small></span>
+          </a>
+          <img class="daily" src="images/daily.webp" alt="江西日报社">
+          <div class="motto">
+            <img src="images/duchang.webp" alt="江西·都昌">三百年牙都
+          </div>
+          <button class="menu-toggle" aria-controls="navigation" aria-expanded="false">菜单</button>
+        </div>
+      </div>
+      <nav aria-label="主导航" id="navigation">
+        <div class="wrap nav-inner">
+          <a href="#home" aria-current="page">首页</a>
+          <div class="nav-group">
+            <button aria-expanded="false" aria-controls="news-links">新闻报道</button>
+            <div class="submenu" id="news-links">
+              <a href="#news">热点新闻</a>
+              <a href="#people">人物专访</a>
+              <a href="#companies">企业风采</a>
+            </div>
+          </div>
+          <div class="nav-group">
+            <button aria-expanded="false" aria-controls="industry-links">行业观察</button>
+            <div class="submenu" id="industry-links">
+              <a href="#industry">行业资讯</a>
+              <button data-topic="tech">前沿技术</button>
+              <button data-topic="education">学术教育</button>
+            </div>
+          </div>
+          <div class="nav-group">
+            <button aria-expanded="false" aria-controls="health-links">专家指南</button>
+            <div class="submenu" id="health-links">
+              <button data-topic="health">专家解读</button>
+              <button data-topic="care">口腔小妙招</button>
+            </div>
+          </div>
+          <a href="#services">办事大厅</a>
+          <button data-topic="expo">博览会</button>
+          <a href="#partners">合作伙伴</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="都昌城市风光">
+        <h1><img src="images/calligraphy.webp" alt="江西都昌"> · 三百年牙都</h1>
+        <p>中国牙都网欢迎你</p>
+      </section>
+
+      <div class="wrap">
+        <section id="news" aria-labelledby="news-heading">
+          <h2 id="news-heading"><span lang="en">News Report</span>新闻报道</h2>
+          <div class="news-grid">
+            <div class="featured" aria-label="焦点新闻轮播">
+              <button class="feature-story" aria-live="polite">
+                <img id="feature-image" alt="">
+                <strong id="feature-title"></strong>
+                <span id="feature-summary"></span>
+              </button>
+              <button class="arrow prev" aria-label="上一条新闻"></button>
+              <button class="arrow next" aria-label="下一条新闻"></button>
+            </div>
+            <div class="headlines">
+              <ul id="news-list"></ul>
+              <button class="more-news">查看更多</button>
+            </div>
+          </div>
+        </section>
+        <section class="columns" aria-label="专题栏目"></section>
+        <button class="health" data-topic="health">
+          <span>这四个口腔问题<strong>千万别忽视</strong></span>
+        </button>
+        <section id="partners" aria-labelledby="partners-heading">
+          <h2 id="partners-heading"><span lang="en">Cooperative Partner</span>合作伙伴</h2>
+          <div class="partner-carousel">
+            <button class="arrow prev" aria-label="上一组合作伙伴"></button>
+            <ul class="partner-logos">
+              <li><img src="images/partner-1.webp" alt="R&amp;L Medical"></li>
+              <li><img src="images/partner-2.webp" alt="Konpozon"></li>
+              <li><img src="images/partner-3.webp" alt="百度"></li>
+              <li><img src="images/partner-4.webp" alt="ANDcare"></li>
+              <li><img src="images/partner-5.webp" alt="YOUHE"></li>
+              <li><img src="images/partner-6.webp" alt="AUCME"></li>
+              <li><img src="images/partner-7.webp" alt="Spier"></li>
+              <li><img src="images/partner-8.webp" alt="中国牙都网"></li>
+            </ul>
+            <button class="arrow next" aria-label="下一组合作伙伴"></button>
+          </div>
+        </section>
+      </div>
+      <aside class="cooperate" id="services">
+        <div class="wrap">
+          <div>
+            <h3>合作意向服务</h3>
+            <p>汇聚行业力量，携手合作共赢。</p>
+          </div>
+          <button data-topic="cooperate">加入我们</button>
+        </div>
+      </aside>
+    </main>
+
+    <button class="consult" data-topic="consult">
+      <strong>点击咨询</strong>24H在线客服
+      <img src="images/headset.webp" alt="">
+    </button>
+    <footer>
+      <div class="footer-inner">
+        <a class="footer-brand" href="#home"><img src="images/tooth.webp" alt="">中国牙都网</a>
+        <div>
+          <p>主办单位：江西日报社</p>
+          <p>中国牙都网 · 口腔产业信息服务平台</p>
+          <p>新闻报道　行业观察　专家指南　企业风采</p>
+          <p>Copyright © 2024 中国牙都网 版权所有</p>
+          <p>本页面为静态演示，资讯与联系方式仅供示例。</p>
+        </div>
+        <address>
+          电话：400-000-0000<br>
+          邮箱：yadu@example.com<br>
+          地址：江西省九江市都昌县
+        </address>
+        <div class="service-links">
+          <button data-topic="care"><img src="images/service.webp" alt="">口腔健康<br>科普服务</button>
+          <button data-topic="tech"><img src="images/globe.webp" alt="">行业资讯<br>技术交流</button>
+          <button data-topic="cooperate"><img src="images/shield.webp" alt="">企业合作<br>服务平台</button>
+        </div>
+      </div>
+    </footer>
+
+    <dialog aria-labelledby="detail-title">
+      <form method="dialog"><button aria-label="关闭">×</button></form>
+      <h3 id="detail-title"></h3>
+      <div id="detail-body"></div>
+    </dialog>
+  </body>
+</html>
