@@ -6,6 +6,7 @@ const reports = [
     image: "forum",
     title: "“我和我的祖国，一刻也不能分割”",
     summary: REPORT_TEASER,
+    caption: "近日，中国对外贸易中心干部职工深情演唱《我和我的祖国》，用激昂......",
   },
   {
     day: 28,
@@ -34,7 +35,7 @@ const columns = [
   { id: "companies", name: "企业风采", image: "dental-care" },
 ];
 const columnStories = [
-  ["教育部提醒考生及家长警惕“高价辅导”", "考生和家长应通过官方渠道了解招生政策，谨慎辨别各类辅导信息。"],
+  ["教育部提醒考生及家长警惕 “高价辅导”", "考生和家长应通过官方渠道了解招生政策，谨慎辨别各类辅导信息。"],
   [reports[2].title, reports[2].summary],
   [reports[3].title, reports[3].summary],
   ["孙洪山检查指导高考阅卷工作:确保高考公平公正", "检查组了解阅卷工作流程和各环节的质量控制情况。"],
@@ -163,7 +164,7 @@ function selectReport(index) {
   const report = reports[currentReport];
   document.querySelector("#feature-image").src = `images/${report.image}.webp`;
   document.querySelector("#feature-title").textContent = report.title;
-  document.querySelector("#feature-summary").textContent = report.summary;
+  document.querySelector("#feature-summary").textContent = report.caption ?? report.summary;
   newsList.querySelectorAll("button").forEach((button, i) => {
     button.setAttribute("aria-pressed", i === currentReport);
   });
